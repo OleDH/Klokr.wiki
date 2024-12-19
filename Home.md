@@ -1,4 +1,4 @@
-Welcome to the Clockr wiki!
+Welcome to the Klokr wiki!
 
 
 Main roadmap:
