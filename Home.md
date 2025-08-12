@@ -4,7 +4,7 @@ Welcome to the Klokr wiki!
 Main roadmap:
 
 
-    To Do list
+    To Do list - [ x ]
     Manual appclocking
     End of week report
     Tracking of time on each app
